@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>محاكي حصاد الطاقة الهجين - ISEF</title>
+<title>حصاد الطاقة الاهتزازية الهجين | Innovest</title>
 <style>
   :root {
     --bg: #0b1120;
@@ -26,6 +26,7 @@
   * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
   body { background-color: var(--bg); color: var(--text); margin: 0; padding: 14px; display: flex; flex-direction: column; align-items: center; transition: 0.25s; }
   
+  .badge-stage { background:#064e3b; color:#a7f3d0; padding:6px 10px; border-radius:20px; font-size:12px; white-space:nowrap; }
   .top-bar { width: 100%; max-width: 1320px; display: flex; justify-content: space-between; align-items: center; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 18px; margin-bottom: 12px; flex-wrap: wrap; gap: 10px; }
   .title-area h1 { margin: 0; font-size: 19px; color: var(--accent); }
   .title-area p { margin: 3px 0 0 0; font-size: 12.5px; color: var(--muted); }
@@ -99,13 +100,54 @@
 <div class="top-bar">
   <div class="title-area">
     <h1 data-ar="نظام حصاد الطاقة الهجين: البيزو الكابولي + مسرّع الملفات الدائري" data-en="Hybrid Energy Harvesting System: Cantilever Piezo + Circular Coil Accelerator">نظام حصاد الطاقة الهجين: البيزو الكابولي + مسرّع الملفات الدائري</h1>
-    <p data-ar="نموذج أولي تفاعلي متكامل لمسابقة أيسيف (ISEF) - التحكم البرمجي والمحاكاة الفيزيائية" data-en="Integrated Interactive Prototype for ISEF - Embedded Control & Physics Simulation">نموذج أولي تفاعلي متكامل لمسابقة أيسيف (ISEF) - التحكم البرمجي والمحاكاة الفيزيائية</p>
+    <p data-ar="نموذج أولي تفاعلي متكامل للعرض في Innovest - التحكم البرمجي والمحاكاة الفيزيائية" data-en="Interactive Design Simulation & Innovation Concept for Innovest">نموذج أولي تفاعلي متكامل للعرض في Innovest - التحكم البرمجي والمحاكاة الفيزيائية</p>
   </div>
   <div class="top-actions">
     <button class="action-btn" id="langBtn" onclick="toggleLanguage()">English / عربي</button>
     <button class="action-btn" id="themeBtn" onclick="toggleTheme()">☀️ وضع النهار</button>
   </div>
 </div>
+
+<!-- تعريف المشروع ومرحلة التطوير -->
+<section class="window-section active" style="display:block; margin-bottom:12px;">
+  <div class="window-title">
+    <span>عن المشروع | Hybrid Vibration Energy Harvesting</span>
+    <span class="badge-stage">مرحلة التصميم والمحاكاة</span>
+  </div>
+  <p style="line-height:1.8; margin:8px 0 12px;">
+    يدرس المشروع تصميم نظام هجين يستهدف تحويل الاهتزازات الميكانيكية إلى طاقة كهربائية،
+    من خلال الجمع بين شرائح PVDF الكهروضغطية والحث الكهرومغناطيسي باستخدام ملفات نحاسية
+    ومغناطيس متحرك. ويعرض هذا الموقع تصورًا تفاعليًا لمسار الطاقة ومكوّنات النظام.
+  </p>
+  <div class="qa-grid">
+    <div class="qa-card">
+      <h4>الابتكار العلمي</h4>
+      <p>دمج مسارين لتحويل الطاقة في منظومة واحدة: التحويل الكهروضغطي والتحويل الكهرومغناطيسي، مع دراسة تخزين الطاقة وإدارة خرجها لتغذية أحمال منخفضة الاستهلاك.</p>
+    </div>
+    <div class="qa-card">
+      <h4>الإمكانات التجارية المستقبلية</h4>
+      <p>تطبيقات محتملة قيد الدراسة، مثل دعم حساسات إنترنت الأشياء في البيئات التي تتوفر فيها اهتزازات ميكانيكية. يتطلب إثبات الجدوى تصنيع نموذج واختباره ومقارنة الطاقة المحصودة باستهلاك الحمل.</p>
+    </div>
+  </div>
+  <div style="background:var(--card-inner); border:1px solid #d97706; border-right:4px solid #f59e0b; border-radius:10px; padding:12px; margin-top:12px; line-height:1.8;">
+    <strong style="color:#fbbf24;">تنبيه علمي مهم:</strong>
+    النموذج المعروض هنا محاكاة تفاعلية مبنية بـ HTML/JavaScript. الأرقام والمؤشرات التي تتغير أثناء التشغيل
+    هي مخرجات حسابية داخل المحاكاة وليست قياسات مختبرية أو نتائج اختبار لنموذج مادي.
+    لم يُصنّع أو يُختبر النموذج الفيزيائي النهائي بعد. يجب استبدال أي قيم افتراضية بنتائج موثقة
+    عند إجراء التجارب الفعلية.
+  </div>
+  <h3 style="color:var(--accent); margin:18px 0 8px;">خطة التحقق والتطوير</h3>
+  <ol style="line-height:1.9; padding-right:22px;">
+    <li>تصنيع نموذج أولي ميكانيكي وكهربائي وفق التصميم.</li>
+    <li>قياس الجهد والتيار والقدرة والطاقة المخزنة بأجهزة قياس مناسبة.</li>
+    <li>اختبار النظام عند ترددات وسعات اهتزاز مختلفة وتسجيل ظروف كل تجربة.</li>
+    <li>مقارنة النتائج العملية بمخرجات المحاكاة وتحديث افتراضات النموذج.</li>
+    <li>حساب تكلفة التصنيع وتقييم جدوى تشغيل الحمل المستهدف قبل ادعاء أي وفر اقتصادي.</li>
+  </ol>
+  <p style="color:var(--muted); font-size:12px; margin-bottom:0;">
+    حالة المشروع: تصميم مفاهيمي ومحاكاة تفاعلية — لا توجد حتى الآن نتائج تجريبية من نموذج مادي.
+  </p>
+</section>
 
 <!-- لوحة التحكم والمؤشرات الحية -->
 <div class="control-panel">
@@ -140,6 +182,7 @@
     <button class="ctrl-btn btn-reset" onclick="resetSystem()" data-ar="🔄 تصفير" data-en="🔄 Reset">🔄 تصفير</button>
   </div>
 
+  <p style="color:var(--muted); font-size:12px; margin:8px 0 0;">المؤشرات التالية محاكاة حسابية توضيحية وليست قراءات من أجهزة قياس فعلية.</p>
   <div class="metrics-grid">
     <div class="metric-card">
       <span data-ar="المكثف الأول C1 (1F)" data-en="Buffer Cap C1 (1F)">المكثف الأول C1 (1F)</span>
@@ -181,7 +224,7 @@
 <div id="win-sim" class="window-section active">
   <div class="window-title">
     <span data-ar="المحاكي الفيزيائي لمسار الطاقة (من البيزو الكابولي إلى تشغيل الحساس)" data-en="Physics Energy Pipeline Simulator (Cantilever Piezo to IoT Sensor Load)">المحاكي الفيزيائي لمسار الطاقة (من البيزو الكابولي إلى تشغيل الحساس)</span>
-    <span style="font-size:12px; color:var(--muted);" data-ar="ملاحظة: تتوقف الكرة في أقل من 8 ثوانٍ عند فصل التغذية لمحاكاة الاحتكاك الفعلي" data-en="Note: Sphere decelerates to full stop in <8s when power is cut">ملاحظة: تتوقف الكرة في أقل من 8 ثوانٍ عند فصل التغذية لمحاكاة الاحتكاك الفعلي</span>
+    <span style="font-size:12px; color:var(--muted);" data-ar="ملاحظة: التباطؤ في هذا العرض ناتج عن معاملات افتراضية داخل المحاكاة وليس اختبارًا عمليًا" data-en="Note: Deceleration is simulated using illustrative model parameters">ملاحظة: التباطؤ في هذا العرض ناتج عن معاملات افتراضية داخل المحاكاة وليس اختبارًا عمليًا</span>
   </div>
   <canvas id="simCanvas" width="1260" height="390"></canvas>
 </div>
@@ -205,7 +248,7 @@
 <!-- نافذة 4: راسم الإشارة -->
 <div id="win-scope" class="window-section">
   <div class="window-title">
-    <span data-ar="راسم الإشارة الحي (Dual-Channel Oscilloscope) ومقارنة الأداء" data-en="Live Dual-Channel Oscilloscope & Performance Comparison">راسم الإشارة الحي (Dual-Channel Oscilloscope) ومقارنة الأداء</span>
+    <span data-ar="راسم الإشارة الافتراضي ومخرجات المحاكاة (Simulation Output)" data-en="Simulated Waveforms & Model Output">راسم الإشارة الافتراضي ومخرجات المحاكاة (Simulation Output)</span>
   </div>
   <canvas id="scopeCanvas" width="1260" height="270"></canvas>
   <table>
@@ -213,7 +256,7 @@
       <tr>
         <th data-ar="المرحلة / المكون" data-en="Stage / Component">المرحلة / المكون</th>
         <th data-ar="الوظيفة الهندسية" data-en="Engineering Function">الوظيفة الهندسية</th>
-        <th data-ar="الجهد / التيار" data-en="Voltage / Current">الجهد / التيار</th>
+        <th data-ar="قيم النموذج التوضيحية" data-en="Illustrative Model Values">قيم النموذج التوضيحية</th>
         <th data-ar="ملاحظة التصميم" data-en="Design Note">ملاحظة التصميم</th>
       </tr>
     </thead>
@@ -249,7 +292,7 @@
 <!-- نافذة 5: الفيزياء وأسئلة المحكمين -->
 <div id="win-qa" class="window-section">
   <div class="window-title">
-    <span data-ar="المعادلات الفيزيائية ودليل الإجابة على لجنة تحكيم أيسيف (ISEF)" data-en="Governing Physics Equations & ISEF Judges Defense Guide">المعادلات الفيزيائية ودليل الإجابة على لجنة تحكيم أيسيف (ISEF)</span>
+    <span data-ar="المعادلات الفيزيائية ودليل العرض الفني والتجاري في Innovest" data-en="Governing Physics Equations & Innovest Technical & Business Presentation Guide">المعادلات الفيزيائية ودليل العرض الفني والتجاري في Innovest</span>
   </div>
   <div class="qa-grid">
     <div class="qa-card">
@@ -258,640 +301,4 @@
     </div>
     <div class="qa-card">
       <h4 data-ar="كيف يتوافق النظام مع قانون حفظ الطاقة؟" data-en="How does the system obey Conservation of Energy?">كيف يتوافق النظام مع قانون حفظ الطاقة؟</h4>
-      <p data-ar="النظام لا يخلق طاقة من العدم؛ بل يعمل كمضخّم نبضي ومحوّل تردد (Frequency Up-Converter). يجمع الطاقة الميكانيكية البطيئة في المكثف C1 ثم يطلقها في مسرّع الملفات لرفع معدل قطع خطوط الفيض المغناطيسي (dΦ/dt) وتوليد تيار حثي قابل للتخزين في C2." data-en="The system does not create energy; it acts as a Pulse Amplifier & Frequency Up-Converter. Slow mechanical energy accumulates in C1 and fires the coils to maximize magnetic flux rate (dΦ/dt) stored in C2.">النظام لا يخلق طاقة من العدم؛ بل يعمل كمضخّم نبضي ومحوّل تردد (Frequency Up-Converter). يجمع الطاقة الميكانيكية البطيئة في المكثف C1 ثم يطلقها في مسرّع الملفات لرفع معدل قطع خطوط الفيض المغناطيسي (dΦ/dt) وتوليد تيار حثي قابل للتخزين في C2.</p>
-    </div>
-    <div class="qa-card">
-      <h4 data-ar="لماذا تتوقف الكرة خلال أقل من 8 ثوانٍ عند فصل الكهرباء؟" data-en="Why does the sphere stop in under 8 seconds when power is cut?">لماذا تتوقف الكرة خلال أقل من 8 ثوانٍ عند فصل الكهرباء؟</h4>
-      <p data-ar="تم ضبط معامل التخميد والاحتكاك الهوائي والمغناطيسي (Damping & Eddy Current Drag) في المحاكي ليعكس السلوك الفيزيائي الحقيقي، بحيث تتبدد الطاقة الحركية للكرة وتتوقف تماماً خلال 6 إلى 8 ثوانٍ بمجرد توقف نبضات التغذية من المكثف C1." data-en="Aerodynamic friction and magnetic eddy-current damping are calibrated so the sphere's kinetic energy dissipates realistically, coming to a complete stop within 6–8 seconds once C1 pulses stop.">تم ضبط معامل التخميد والاحتكاك الهوائي والمغناطيسي (Damping & Eddy Current Drag) في المحاكي ليعكس السلوك الفيزيائي الحقيقي، بحيث تتبدد الطاقة الحركية للكرة وتتوقف تماماً خلال 6 إلى 8 ثوانٍ بمجرد توقف نبضات التغذية من المكثف C1.</p>
-    </div>
-    <div class="qa-card">
-      <h4 data-ar="ما وظيفة المكثف الكبير C2 ومنظم الأردوينو؟" data-en="What is the role of Large Cap C2 and the Arduino Regulator?">ما وظيفة المكثف الكبير C2 ومنظم الأردوينو؟</h4>
-      <p data-ar="التيار الناتج عن المولد الدائري يكون متقطعاً؛ لذا يقوم المكثف الكبير C2 (بسعة 10 فاراد) بتخزينه، ثم يتولى الأردوينو تنظيم الجهد عند 3.3V مستقر لتشغيل الحساس اللاسلكي وإرسال حزم البيانات دون انقطاع." data-en="Output current from the circular generator is pulsed; Large Cap C2 (10F) buffers this energy, while the Arduino regulates a steady 3.3V output to power the wireless IoT sensor continuously.">التيار الناتج عن المولد الدائري يكون متقطعاً؛ لذا يقوم المكثف الكبير C2 (بسعة 10 فاراد) بتخزينه، ثم يتولى الأردوينو تنظيم الجهد عند 3.3V مستقر لتشغيل الحساس اللاسلكي وإرسال حزم البيانات دون انقطاع.</p>
-    </div>
-  </div>
-</div>
-
-<script>
-  let lang = 'ar';
-  let piezoCount = 3;
-  let coilCount = 4;
-  let boostMult = 1.5;
-
-  let cap1V = 0.0;
-  let cap2V = 0.0;
-  const cap2Max = 5.5;
-
-  let tipDeflection = 0;
-  let isFiring = false;
-  let activeCoilIdx = -1;
-  let ballAngle = -Math.PI / 2;
-  let angularSpeed = 0; // rad/frame at 60fps
-  let genCurrent = 0;
-  let packetsSent = 0;
-  let sensorPulseWave = 0;
-  let energyParticles = [];
-  let autoTimer = null;
-  let activeCppStep = 'loop';
-
-  // بيانات راسم الإشارة
-  const scopeCap1 = new Array(160).fill(0);
-  const scopeCurr = new Array(160).fill(0);
-  const scopeCap2 = new Array(160).fill(0);
-
-  function getThreshold1() {
-    return +(2.4 + coilCount * 0.22).toFixed(2);
-  }
-
-  function openWindow(winId, btn) {
-    document.querySelectorAll('.window-section').forEach(w => w.classList.remove('active'));
-    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-    document.getElementById(winId).classList.add('active');
-    btn.classList.add('active');
-  }
-
-  function toggleTheme() {
-    document.body.classList.toggle('light-mode');
-    updateStaticTexts();
-  }
-
-  function toggleLanguage() {
-    lang = (lang === 'ar') ? 'en' : 'ar';
-    document.documentElement.lang = lang;
-    document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
-    updateStaticTexts();
-    renderCppCode();
-  }
-
-  function updateStaticTexts() {
-    document.querySelectorAll('[data-ar]').forEach(el => {
-      el.textContent = el.getAttribute('data-' + lang);
-    });
-    const isLight = document.body.classList.contains('light-mode');
-    document.getElementById('themeBtn').textContent = isLight
-      ? (lang === 'ar' ? '🌙 وضع الليل' : '🌙 Dark Mode')
-      : (lang === 'ar' ? '☀️ وضع النهار' : '☀️ Light Mode');
-
-    const autoBtn = document.getElementById('autoBtn');
-    if (autoTimer) {
-      autoBtn.textContent = (lang === 'ar') ? '⏹ إيقاف الاهتزاز التلقائي' : '⏹ Stop Auto-Vibration';
-    } else {
-      autoBtn.textContent = (lang === 'ar') ? '⚡ تشغيل اهتزاز تلقائي مستمر' : '⚡ Start Continuous Auto-Vibration';
-    }
-    updateConfig();
-  }
-
-  function updateConfig() {
-    piezoCount = parseInt(document.getElementById('piezoSlider').value);
-    coilCount = parseInt(document.getElementById('coilSlider').value);
-    boostMult = parseInt(document.getElementById('boostSlider').value) / 10;
-
-    document.getElementById('piezoCountLabel').textContent = (lang === 'ar') ? `${piezoCount} شرائح` : `${piezoCount} Strips`;
-    document.getElementById('coilCountLabel').textContent = (lang === 'ar') ? `${coilCount} ملفات` : `${coilCount} Coils`;
-    document.getElementById('boostLabel').textContent = `${boostMult.toFixed(1)}x`;
-    renderCppCode();
-  }
-
-  function renderCppCode() {
-    const box = document.getElementById('cppCodeDisplay');
-    const th = getThreshold1();
-    let coilLines = '';
-    for (let i = 0; i < coilCount; i++) {
-      const pulseMs = Math.max(4, Math.round((15 - i * 1.4) / Math.sqrt(boostMult)));
-      const cls = (activeCppStep === 'coil_' + i) ? 'code-line active-line' : 'code-line';
-      coilLines += `<div class="${cls}">  <span class="fn">fireCoil</span>(COILS[${i}], <span class="num">${pulseMs}</span>); <span class="cm">// Stage ${i + 1} Electromagnetic Push</span></div>
-`;
-    }
-
-    box.innerHTML = `
-<div class="code-line"><span class="cm">// Hybrid Piezo-Electromagnetic Harvester Firmware (C++)</span></div>
-<div class="code-line"><span class="kw">const int</span> PIEZO_STRIPS = <span class="num">${piezoCount}</span>;</div>
-<div class="code-line"><span class="kw">const int</span> COIL_COUNT   = <span class="num">${coilCount}</span>;</div>
-<div class="code-line"><span class="kw">const float</span> C1_THRESHOLD = <span class="num">${th}</span>; <span class="cm">// Volts required to fire coils</span></div>
-<div class="code-line"><span class="kw">const float</span> C2_REG_MIN   = <span class="num">3.30</span>; <span class="cm">// Volts required for Arduino & Sensor</span></div>
-<br>
-<div class="${activeCppStep === 'loop' ? 'code-line active-line' : 'code-line'}"><span class="kw">void</span> <span class="fn">loop</span>() {</div>
-<div class="${activeCppStep === 'loop' ? 'code-line active-line' : 'code-line'}">  <span class="kw">float</span> vCap1 = <span class="fn">readBufferCapC1</span>(A0); <span class="cm">// Charging from ${piezoCount} Cantilever PVDF strips</span></div>
-<div class="${activeCppStep === 'fire' ? 'code-line active-line' : 'code-line'}">  <span class="kw">if</span> (vCap1 >= C1_THRESHOLD) {</div>
-<div class="${activeCppStep === 'fire' ? 'code-line active-line' : 'code-line'}">    <span class="fn">accelerateCircularGenerator</span>();</div>
-<div class="code-line">  }</div>
-<div class="${activeCppStep === 'reg' ? 'code-line active-line' : 'code-line'}">  <span class="kw">if</span> (<span class="fn">readStorageCapC2</span>(A1) >= C2_REG_MIN) {</div>
-<div class="${activeCppStep === 'reg' ? 'code-line active-line' : 'code-line'}">    <span class="fn">regulate3V3AndTransmitSensor</span>(); <span class="cm">// Powers IoT Sensor Node</span></div>
-<div class="code-line">  }</div>
-<div class="code-line">}</div>
-<br>
-<div class="code-line"><span class="kw">void</span> <span class="fn">accelerateCircularGenerator</span>() {</div>
-${coilLines}<div class="${activeCppStep === 'store' ? 'code-line active-line' : 'code-line'}">  <span class="fn">rectifyAndStoreToCapC2</span>(); <span class="cm">// Harvests induced current into 10F Cap</span></div>
-<div class="code-line">}</div>`;
-  }
-
-  function spawnParticle(stage) {
-    energyParticles.push({ stage: stage, progress: 0 });
-  }
-
-  function flexPiezo() {
-    tipDeflection = 28; // انثناء الطرف الأيمن الحر للأسفل
-    const th = getThreshold1();
-    if (!isFiring) {
-      const gain = 0.35 * piezoCount;
-      cap1V = Math.min(th, cap1V + gain);
-      activeCppStep = 'loop';
-      renderCppCode();
-      if (cap1V >= th) {
-        triggerAccelerator();
-      }
-    }
-  }
-
-  function toggleAuto() {
-    const btn = document.getElementById('autoBtn');
-    if (autoTimer) {
-      clearInterval(autoTimer);
-      autoTimer = null;
-      btn.classList.remove('active');
-    } else {
-      btn.classList.add('active');
-      autoTimer = setInterval(flexPiezo, 420);
-    }
-    updateStaticTexts();
-  }
-
-  function turboBoost() {
-    const th = getThreshold1();
-    cap1V = th;
-    triggerAccelerator();
-  }
-
-  function resetSystem() {
-    if (autoTimer) toggleAuto();
-    cap1V = 0;
-    cap2V = 0;
-    angularSpeed = 0;
-    genCurrent = 0;
-    packetsSent = 0;
-    isFiring = false;
-    activeCoilIdx = -1;
-    energyParticles = [];
-    activeCppStep = 'loop';
-    renderCppCode();
-  }
-
-  function triggerAccelerator() {
-    if (isFiring) return;
-    isFiring = true;
-    activeCppStep = 'fire';
-    renderCppCode();
-
-    const stepDelay = Math.max(95, Math.round(170 / Math.sqrt(boostMult)));
-    for (let i = 0; i < coilCount; i++) {
-      setTimeout(() => {
-        activeCoilIdx = i;
-        activeCppStep = 'coil_' + i;
-        renderCppCode();
-        // زيادة السرعة الدورانية
-        angularSpeed = Math.min(0.32, angularSpeed + (0.032 * boostMult));
-        // تفريغ تدريجي للمكثف الأول C1
-        cap1V = Math.max(0, cap1V - (getThreshold1() / coilCount));
-      }, i * stepDelay);
-    }
-
-    setTimeout(() => {
-      activeCoilIdx = -1;
-      isFiring = false;
-      activeCppStep = 'store';
-      renderCppCode();
-    }, coilCount * stepDelay + 120);
-  }
-
-  // تحديث الفيزياء كل إطار (60 إطار في الثانية)
-  let frameCounter = 0;
-  function updatePhysics() {
-    frameCounter++;
-    tipDeflection *= 0.84;
-
-    // حركة الكرة وتباطؤها السريع (تقف خلال ~6.5 إلى 8 ثوانٍ عند فصل الكهرباء)
-    ballAngle += angularSpeed;
-    if (!isFiring && angularSpeed > 0) {
-      // تخميد أسي + احتكاك جاف يضمن التوقف الكامل خلال أقل من 8 ثوانٍ
-      angularSpeed *= 0.986;
-      angularSpeed -= 0.00028;
-      if (angularSpeed <= 0.001) {
-        angularSpeed = 0;
-      }
-    }
-
-    // حساب التيار الحثي المتولد وشحن المكثف الكبير C2
-    if (angularSpeed > 0.005) {
-      genCurrent = +(angularSpeed * 340 * (coilCount / 4)).toFixed(1);
-      cap2V = Math.min(cap2Max, cap2V + (angularSpeed * 0.038));
-      if (frameCounter % 18 === 0) spawnParticle('gen_to_c2');
-    } else {
-      genCurrent = 0;
-    }
-
-    // تشغيل الأردوينو والحساس النهائي عند وجود طاقة كافية في C2 (>= 3.30V)
-    const arduinoActive = cap2V >= 3.30;
-    if (arduinoActive) {
-      if (frameCounter % 22 === 0) spawnParticle('c2_to_ard');
-      if (frameCounter % 32 === 0) spawnParticle('ard_to_sens');
-      if (frameCounter % 75 === 0) {
-        packetsSent++;
-        sensorPulseWave = 1;
-        cap2V = Math.max(3.15, cap2V - 0.14); // استهلاك طاقة الإرسال
-        if (!isFiring) {
-          activeCppStep = 'reg';
-          renderCppCode();
-        }
-      }
-    }
-
-    if (sensorPulseWave > 0) {
-      sensorPulseWave += 1.8;
-      if (sensorPulseWave > 52) sensorPulseWave = 0;
-    }
-
-    // تحريك جزيئات الطاقة
-    for (let i = energyParticles.length - 1; i >= 0; i--) {
-      energyParticles[i].progress += 0.045;
-      if (energyParticles[i].progress >= 1) {
-        energyParticles.splice(i, 1);
-      }
-    }
-
-    // تحديث راسم الإشارة
-    if (frameCounter % 3 === 0) {
-      scopeCap1.push(cap1V); scopeCap1.shift();
-      scopeCurr.push(genCurrent); scopeCurr.shift();
-      scopeCap2.push(cap2V); scopeCap2.shift();
-    }
-
-    // تحديث المؤشرات النصية
-    const th = getThreshold1();
-    const rpm = Math.round((angularSpeed * 60 * 60) / (2 * Math.PI));
-    document.getElementById('mCap1').textContent = `${cap1V.toFixed(2)}V / ${th}V`;
-    document.getElementById('mRpm').textContent = `${rpm} RPM`;
-    document.getElementById('mCurrent').textContent = `${genCurrent.toFixed(1)} mA`;
-    document.getElementById('mCap2').textContent = `${cap2V.toFixed(2)}V / 5.50V`;
-
-    const ardEl = document.getElementById('mArduino');
-    if (arduinoActive) {
-      ardEl.textContent = (lang === 'ar') ? 'نشط (3.3V)' : 'ACTIVE (3.3V)';
-      ardEl.style.color = '#38bdf8';
-    } else {
-      ardEl.textContent = (lang === 'ar') ? 'انتظار (3.3V)' : 'WAIT (3.3V)';
-      ardEl.style.color = '#94a3b8';
-    }
-
-    const sensEl = document.getElementById('mSensor');
-    sensEl.textContent = (lang === 'ar') ? `${packetsSent} حزمة` : `${packetsSent} PKTS`;
-    sensEl.style.color = arduinoActive ? '#22c55e' : '#94a3b8';
-  }
-
-  // رسم نافذة 1: المحاكي الفيزيائي
-  function drawPhysicsSim() {
-    const canvas = document.getElementById('simCanvas');
-    const ctx = canvas.getContext('2d');
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-    const th = getThreshold1();
-    const arduinoActive = cap2V >= 3.30;
-
-    // 1. مصفوفة البيزو الكابولية (مثبتة من اليسار وتنثني من الطرف الأيمن الحر)
-    const pStartX = 55;
-    const pLen = 135;
-    const baseY = 195 - (piezoCount - 1) * 11;
-
-    // عمود التثبيت الميكانيكي على اليسار
-    ctx.fillStyle = '#475569';
-    ctx.fillRect(pStartX - 14, baseY - 22, 14, (piezoCount - 1) * 22 + 44);
-    ctx.fillStyle = '#e2e8f0';
-    ctx.font = 'bold 12px sans-serif';
-    ctx.textAlign = 'center';
-    ctx.fillText(lang === 'ar' ? 'تثبيت' : 'CLAMP', pStartX - 7, baseY - 30);
-
-    for (let i = 0; i < piezoCount; i++) {
-      const y0 = baseY + i * 22;
-      const tipY = y0 + tipDeflection;
-      ctx.strokeStyle = '#38bdf8';
-      ctx.lineWidth = 6;
-      ctx.beginPath();
-      ctx.moveTo(pStartX, y0);
-      // منحنى كابولي يثبت عند اليسار وينحني عند الطرف الأيمن
-      ctx.quadraticCurveTo(pStartX + pLen * 0.45, y0 + tipDeflection * 0.15, pStartX + pLen, tipY);
-      ctx.stroke();
-
-      // الكتلة الطرفية (Tip Mass) في الطرف الأيمن الحر
-      ctx.fillStyle = '#f59e0b';
-      ctx.beginPath();
-      ctx.arc(pStartX + pLen, tipY, 6, 0, Math.PI * 2);
-      ctx.fill();
-    }
-
-    ctx.fillStyle = '#38bdf8';
-    ctx.font = 'bold 14px sans-serif';
-    ctx.fillText(lang === 'ar' ? `1. مصفوفة البيزو (${piezoCount}x)` : `1. Piezo Array (${piezoCount}x)`, 120, 42);
-    ctx.fillStyle = '#94a3b8';
-    ctx.font = '12px sans-serif';
-    ctx.fillText(lang === 'ar' ? 'ثني من الطرف الأيمن الحر' : 'Right Free-Tip Bending', 120, 62);
-
-    // سلك ربط 1 -> 2
-    ctx.strokeStyle = '#475569';
-    ctx.lineWidth = 3;
-    ctx.beginPath(); ctx.moveTo(205, 195); ctx.lineTo(265, 195); ctx.stroke();
-
-    // 2. المكثف الأول C1 (1F)
-    ctx.fillStyle = '#38bdf8';
-    ctx.font = 'bold 14px sans-serif';
-    ctx.fillText(lang === 'ar' ? '2. المكثف الأول C1 (1F)' : '2. Buffer Cap C1 (1F)', 310, 42);
-    ctx.strokeStyle = '#38bdf8';
-    ctx.lineWidth = 3;
-    ctx.strokeRect(270, 120, 80, 150);
-    const h1 = (cap1V / th) * 144;
-    ctx.fillStyle = cap1V >= th ? '#10b981' : '#0284c7';
-    ctx.fillRect(273, 267 - h1, 74, h1);
-    ctx.fillStyle = '#f8fafc';
-    ctx.font = 'bold 13px monospace';
-    ctx.fillText(`${cap1V.toFixed(2)}V`, 310, 295);
-
-    // سلك ربط 2 -> 3
-    ctx.strokeStyle = isFiring ? '#ef4444' : '#475569';
-    ctx.lineWidth = 3;
-    ctx.beginPath(); ctx.moveTo(350, 195); ctx.lineTo(425, 195); ctx.stroke();
-
-    // 3. مسرّع الملفات الدائري
-    const cx = 535, cy = 195, rad = 95;
-    ctx.fillStyle = '#f59e0b';
-    ctx.font = 'bold 14px sans-serif';
-    ctx.fillText(lang === 'ar' ? `3. المولد الكهرومغناطيسي (${coilCount} ملفات)` : `3. EM Generator (${coilCount} Coils)`, cx, 42);
-
-    ctx.beginPath();
-    ctx.arc(cx, cy, rad, 0, Math.PI * 2);
-    ctx.strokeStyle = 'rgba(148,163,184,0.22)';
-    ctx.lineWidth = 28;
-    ctx.stroke();
-
-    // الكرة المعدنية
-    const bx = cx + Math.cos(ballAngle) * rad;
-    const by = cy + Math.sin(ballAngle) * rad;
-    const grad = ctx.createRadialGradient(bx - 3, by - 3, 2, bx, by, 12);
-    grad.addColorStop(0, '#ffffff');
-    grad.addColorStop(0.6, '#cbd5e1');
-    grad.addColorStop(1, '#334155');
-    ctx.beginPath();
-    ctx.arc(bx, by, 12, 0, Math.PI * 2);
-    ctx.fillStyle = grad;
-    ctx.fill();
-
-    // الملفات النحاسية
-    for (let i = 0; i < coilCount; i++) {
-      const a = -Math.PI / 2 + (i * 2 * Math.PI / coilCount);
-      const kx = cx + Math.cos(a) * rad;
-      const ky = cy + Math.sin(a) * rad;
-      ctx.save();
-      ctx.translate(kx, ky);
-      ctx.rotate(a + Math.PI / 2);
-      ctx.fillStyle = (activeCoilIdx === i) ? '#ef4444' : '#b45309';
-      ctx.fillRect(-15, -18, 30, 36);
-      ctx.strokeStyle = (activeCoilIdx === i) ? '#fef08a' : '#78350f';
-      ctx.lineWidth = 2;
-      ctx.strokeRect(-15, -18, 30, 36);
-      ctx.restore();
-    }
-
-    // سلك ربط 3 -> 4
-    ctx.strokeStyle = genCurrent > 0 ? '#10b981' : '#475569';
-    ctx.lineWidth = 3;
-    ctx.beginPath(); ctx.moveTo(645, 195); ctx.lineTo(725, 195); ctx.stroke();
-
-    // 4. المكثف الكبير C2 (10F)
-    ctx.fillStyle = '#fb923c';
-    ctx.font = 'bold 14px sans-serif';
-    ctx.fillText(lang === 'ar' ? '4. مكثف كبير C2 (10F)' : '4. Large Cap C2 (10F)', 775, 42);
-    ctx.strokeStyle = '#fb923c';
-    ctx.lineWidth = 3;
-    ctx.strokeRect(730, 110, 90, 170);
-    const h2 = (cap2V / cap2Max) * 164;
-    ctx.fillStyle = '#ea580c';
-    ctx.fillRect(733, 277 - h2, 84, h2);
-    ctx.fillStyle = '#f8fafc';
-    ctx.font = 'bold 13px monospace';
-    ctx.fillText(`${cap2V.toFixed(2)}V`, 775, 302);
-
-    // سلك ربط 4 -> 5
-    ctx.strokeStyle = arduinoActive ? '#38bdf8' : '#475569';
-    ctx.lineWidth = 3;
-    ctx.beginPath(); ctx.moveTo(820, 195); ctx.lineTo(895, 195); ctx.stroke();
-
-    // 5. منظم الأردوينو (Arduino Nano Regulator)
-    ctx.fillStyle = arduinoActive ? '#1d4ed8' : '#1e293b';
-    ctx.strokeStyle = arduinoActive ? '#60a5fa' : '#475569';
-    ctx.lineWidth = 3;
-    ctx.fillRect(895, 135, 125, 120);
-    ctx.strokeRect(895, 135, 125, 120);
-
-    // LED حالة الأردوينو
-    ctx.beginPath();
-    ctx.arc(957, 155, 5, 0, Math.PI * 2);
-    ctx.fillStyle = arduinoActive ? '#4ade80' : '#475569';
-    ctx.fill();
-
-    ctx.fillStyle = '#ffffff';
-    ctx.font = 'bold 14px sans-serif';
-    ctx.fillText(lang === 'ar' ? '5. أردوينو' : '5. Arduino', 957, 185);
-    ctx.font = '12px monospace';
-    ctx.fillStyle = arduinoActive ? '#bae6fd' : '#94a3b8';
-    ctx.fillText(arduinoActive ? '3.30V REG ON' : 'WAIT >= 3.3V', 957, 210);
-
-    // سلك ربط 5 -> 6
-    ctx.strokeStyle = arduinoActive ? '#22c55e' : '#475569';
-    ctx.lineWidth = 3;
-    ctx.beginPath(); ctx.moveTo(1020, 195); ctx.lineTo(1090, 195); ctx.stroke();
-
-    // 6. الحساس النهائي (IoT Sensor Load)
-    ctx.fillStyle = arduinoActive ? '#047857' : '#1e293b';
-    ctx.strokeStyle = arduinoActive ? '#34d399' : '#475569';
-    ctx.lineWidth = 3;
-    ctx.fillRect(1090, 135, 135, 120);
-    ctx.strokeRect(1090, 135, 135, 120);
-
-    ctx.fillStyle = '#ffffff';
-    ctx.font = 'bold 14px sans-serif';
-    ctx.fillText(lang === 'ar' ? '6. الحساس النهائي' : '6. IoT Sensor', 1157, 182);
-    ctx.font = '12px sans-serif';
-    ctx.fillStyle = arduinoActive ? '#a7f3d0' : '#94a3b8';
-    ctx.fillText(arduinoActive ? (lang === 'ar' ? '📡 يرسل بيانات' : '📡 TX Active') : (lang === 'ar' ? 'متوقف' : 'Standby'), 1157, 208);
-
-    // موجات الإرسال اللاسلكي عند عمل الحساس
-    if (sensorPulseWave > 0) {
-      ctx.beginPath();
-      ctx.arc(1157, 135, sensorPulseWave, Math.PI * 1.15, Math.PI * 1.85);
-      ctx.strokeStyle = `rgba(52, 211, 153, ${1 - sensorPulseWave / 55})`;
-      ctx.lineWidth = 3;
-      ctx.stroke();
-    }
-
-    // رسم جزيئات الطاقة المتحركة
-    energyParticles.forEach(p => {
-      let x = 0, col = '#38bdf8';
-      if (p.stage === 'gen_to_c2') { x = 645 + p.progress * 80; col = '#10b981'; }
-      if (p.stage === 'c2_to_ard') { x = 820 + p.progress * 75; col = '#fb923c'; }
-      if (p.stage === 'ard_to_sens') { x = 1020 + p.progress * 70; col = '#4ade80'; }
-      ctx.beginPath();
-      ctx.arc(x, 195, 5, 0, Math.PI * 2);
-      ctx.fillStyle = col;
-      ctx.fill();
-    });
-  }
-
-  // رسم نافذة 2: لوحة التجميع White Breadboard
-  function drawBreadboard() {
-    const canvas = document.getElementById('breadCanvas');
-    const ctx = canvas.getContext('2d');
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-    // جسم البريد بورد الأبيض
-    ctx.fillStyle = '#f8fafc';
-    ctx.fillRect(30, 65, 1200, 320);
-    ctx.strokeStyle = '#94a3b8';
-    ctx.lineWidth = 3;
-    ctx.strokeRect(30, 65, 1200, 320);
-
-    // خطوط التغذية الحمراء والزرقاء
-    ctx.strokeStyle = '#ef4444'; ctx.lineWidth = 2;
-    ctx.beginPath(); ctx.moveTo(45, 85); ctx.lineTo(1215, 85); ctx.stroke();
-    ctx.strokeStyle = '#3b82f6';
-    ctx.beginPath(); ctx.moveTo(45, 365); ctx.lineTo(1215, 365); ctx.stroke();
-
-    // ثقوب البريد بورد
-    ctx.fillStyle = '#cbd5e1';
-    for (let x = 60; x <= 1200; x += 22) {
-      for (let y = 110; y <= 340; y += 22) {
-        if (Math.abs(y - 225) < 12) continue;
-        ctx.fillRect(x, y, 4, 4);
-      }
-    }
-
-    const stages = [
-      { x: 115, ar: '1. شرائح البيزو', en: '1. Piezo Array', col: '#0284c7' },
-      { x: 310, ar: '2. المكثف الأول C1', en: '2. Buffer Cap C1', col: '#0369a1' },
-      { x: 520, ar: '3. المسرّع + MOSFET', en: '3. Coils + MOSFET', col: '#b45309' },
-      { x: 740, ar: '4. المكثف الكبير C2', en: '4. Large Cap C2', col: '#ea580c' },
-      { x: 945, ar: '5. الأردوينو المنظم', en: '5. Arduino Nano', col: '#1d4ed8' },
-      { x: 1135, ar: '6. الحساس النهائي', en: '6. IoT Sensor', col: '#047857' }
-    ];
-
-    ctx.textAlign = 'center';
-    stages.forEach(st => {
-      ctx.fillStyle = st.col;
-      ctx.fillRect(st.x - 82, 18, 164, 34);
-      ctx.fillStyle = '#ffffff';
-      ctx.font = 'bold 13px sans-serif';
-      ctx.fillText(lang === 'ar' ? st.ar : st.en, st.x, 40);
-    });
-
-    // رسم المكونات على البريد بورد
-    // 1. البيزو
-    ctx.fillStyle = '#0ea5e9';
-    ctx.fillRect(65, 150, 100, 140);
-    ctx.fillStyle = '#fff'; ctx.font = 'bold 13px sans-serif';
-    ctx.fillText(`PVDF (${piezoCount}x)`, 115, 225);
-
-    // 2. C1
-    ctx.fillStyle = '#1e293b';
-    ctx.beginPath(); ctx.arc(310, 220, 38, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = '#38bdf8'; ctx.fillText('C1: 1F', 310, 216);
-    ctx.fillStyle = '#fff'; ctx.fillText(`${cap1V.toFixed(1)}V`, 310, 236);
-
-    // 3. MOSFETs
-    ctx.fillStyle = isFiring ? '#ef4444' : '#334155';
-    ctx.fillRect(460, 150, 120, 140);
-    ctx.fillStyle = '#fff'; ctx.fillText(`MOSFET (${coilCount}ch)`, 520, 225);
-
-    // 4. C2
-    ctx.fillStyle = '#9a3412';
-    ctx.beginPath(); ctx.arc(740, 220, 48, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = '#fed7aa'; ctx.fillText('C2: 10F', 740, 215);
-    ctx.fillStyle = '#fff'; ctx.fillText(`${cap2V.toFixed(1)}V`, 740, 236);
-
-    // 5. Arduino Nano
-    ctx.fillStyle = '#1e3a8a';
-    ctx.fillRect(885, 140, 120, 160);
-    ctx.fillStyle = '#fff'; ctx.fillText('ARDUINO', 945, 215);
-    ctx.fillStyle = '#4ade80'; ctx.fillText(cap2V >= 3.3 ? '3.3V OUT' : 'STANDBY', 945, 238);
-
-    // 6. Sensor
-    ctx.fillStyle = cap2V >= 3.3 ? '#065f46' : '#334155';
-    ctx.fillRect(1080, 155, 110, 130);
-    ctx.fillStyle = '#fff'; ctx.fillText('SENSOR', 1135, 215);
-    ctx.fillText(`${packetsSent} TX`, 1135, 238);
-
-    // أسلاك التوصيل الملونة بين المراحل
-    const wireColor = (active) => active ? '#22c55e' : '#64748b';
-    ctx.lineWidth = 4;
-    ctx.strokeStyle = wireColor(cap1V > 0);
-    ctx.beginPath(); ctx.moveTo(165, 220); ctx.lineTo(272, 220); ctx.stroke();
-
-    ctx.strokeStyle = wireColor(isFiring);
-    ctx.beginPath(); ctx.moveTo(348, 220); ctx.lineTo(460, 220); ctx.stroke();
-
-    ctx.strokeStyle = wireColor(genCurrent > 0);
-    ctx.beginPath(); ctx.moveTo(580, 220); ctx.lineTo(692, 220); ctx.stroke();
-
-    ctx.strokeStyle = wireColor(cap2V >= 3.3);
-    ctx.beginPath(); ctx.moveTo(788, 220); ctx.lineTo(885, 220); ctx.stroke();
-
-    ctx.strokeStyle = wireColor(cap2V >= 3.3);
-    ctx.beginPath(); ctx.moveTo(1005, 220); ctx.lineTo(1080, 220); ctx.stroke();
-  }
-
-  // رسم نافذة 4: راسم الإشارة
-  function drawScope() {
-    const canvas = document.getElementById('scopeCanvas');
-    const ctx = canvas.getContext('2d');
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-    // شبكة الراسم
-    ctx.strokeStyle = '#1e293b';
-    ctx.lineWidth = 1;
-    for (let x = 0; x < canvas.width; x += 40) {
-      ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, canvas.height); ctx.stroke();
-    }
-    for (let y = 0; y < canvas.height; y += 40) {
-      ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(canvas.width, y); ctx.stroke();
-    }
-
-    function plotLine(arr, maxVal, color) {
-      ctx.strokeStyle = color;
-      ctx.lineWidth = 2.5;
-      ctx.beginPath();
-      arr.forEach((v, idx) => {
-        const x = (idx / (arr.length - 1)) * canvas.width;
-        const y = canvas.height - 20 - (Math.min(v, maxVal) / maxVal) * (canvas.height - 50);
-        if (idx === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-      });
-      ctx.stroke();
-    }
-
-    plotLine(scopeCap1, 5.5, '#38bdf8');
-    plotLine(scopeCurr, 150, '#10b981');
-    plotLine(scopeCap2, 5.5, '#fb923c');
-
-    ctx.font = 'bold 13px sans-serif';
-    ctx.textAlign = 'left';
-    ctx.fillStyle = '#38bdf8'; ctx.fillText('■ C1 Voltage (V)', 20, 24);
-    ctx.fillStyle = '#10b981'; ctx.fillText('■ Generator Current (mA)', 180, 24);
-    ctx.fillStyle = '#fb923c'; ctx.fillText('■ Large Cap C2 Storage (V)', 390, 24);
-  }
-
-  function mainLoop() {
-    updatePhysics();
-    drawPhysicsSim();
-    drawBreadboard();
-    drawScope();
-    requestAnimationFrame(mainLoop);
-  }
-
-  updateConfig();
-  mainLoop();
-</script>
-</body>
-</html>
+      <p data-ar="النظام لا يخلق طاقة من العدم؛ بل يعمل كمضخّم نبضي ومحوّل تردد (Frequency Up-Converter). يجمع الطاقة الميكانيكية البطيئة في المكثف C1 ثم يطلقها في مسرّع الملفات لرفع معدل قطع خطوط الفيض المغناطيسي (dΦ/dt) وتوليد تيار حثي قابل للتخزين في C2." data-en="The system does not create energy; it acts as a Pulse Amplifier & Frequency Up-Converter. Slow mechanical energy accumulates in C1 and fires the coils to maximize magnetic flux rate (dΦ/dt) stored in C2.">النظام لا يخلق طاقة من العدم؛ بل يعمل كمضخّم نبضي ومحوّل تردد (Frequency Up-Converter). يجمع الطاقة الميكانيكية البطيئة في المكثف C1 ثم يطلقها في مسرّع الملفات لرفع معدل قطع
